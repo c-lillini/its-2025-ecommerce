@@ -7,6 +7,21 @@ services:
     environment:
       - ASPNETCORE_URLS=http://0.0.0.0:80
       - ConnectionStrings__Catalog=Server=sqldata;Database=Catalog;User Id=sa;Password=Your_password123;TrustServerCertificate=True
+
+  basket:
+    image: "clillini/basket"
+    container_name: "basket"
+    environment:
+      - MONGO_URI=mongodb://mongodb:27017
+    ports:
+      - 8902:80
+  
+  mongodb:
+    image: "mongo:latest"
+    container_name: "mongodb"
+    ports:
+      - 27017:27017
+
   sqldata:
     image: "mcr.microsoft.com/mssql/server:2022-latest"
     container_name: "sqldata"

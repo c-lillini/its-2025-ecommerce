@@ -1,0 +1,25 @@
+meta {
+  name: Create Order
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:8902/orders
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "Cliente":"Christian Lillini",
+    "DataOrdine":"2025-11-07T12:18Z",
+    "Articolo":"AAAA555",
+    "Quantita":3
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
