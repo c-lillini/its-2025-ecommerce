@@ -1,0 +1,20 @@
+meta {
+  name: Set Stock
+  type: http
+  seq: 8
+}
+
+put {
+  url: http://localhost:8080/stock/AAAA123
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {"quantitaVariazione":"-10"}
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

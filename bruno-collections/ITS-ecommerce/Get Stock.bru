@@ -1,0 +1,16 @@
+meta {
+  name: Get Stock
+  type: http
+  seq: 6
+}
+
+get {
+  url: http://localhost:8080/stock/AAAA123
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

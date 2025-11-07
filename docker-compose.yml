@@ -15,6 +15,16 @@ services:
       - MONGO_URI=mongodb://mongodb:27017
     ports:
       - 8902:80
+
+  inventory:
+    image: "clillini/inventory"
+    container_name: "inventory"
+    ports:
+      - 8903:80
+    environment:
+      - ASPNETCORE_URLS=http://0.0.0.0:80
+      - ConnectionStrings__Catalog=Server=sqldata;Database=Catalog;User Id=sa;Password=Your_password123;TrustServerCertificate=True
+
   
   mongodb:
     image: "mongo:latest"
