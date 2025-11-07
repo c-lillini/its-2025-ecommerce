@@ -1,0 +1,38 @@
+# Build artifacts
+bin/
+obj/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# IDE settings
+.vs/
+.vscode/
+
+# Logs and temp files
+*.log
+*.tlog
+*.tmp
+*.temp
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# EF / SQLite local databases
+*.db
+*.db-shm
+*.db-wal
+
+# Docker
+**/Dockerfile.*
+
+# Tooling
+.idea/
+node_modules/
+dist/
+
+catalog/appsettings.Development.json
