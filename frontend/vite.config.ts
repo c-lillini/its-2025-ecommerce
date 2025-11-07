@@ -5,14 +5,11 @@ export default defineConfig({
   plugins: [react()],
   server: {
     proxy: {
-      '/items': {
-        target: 'http://localhost:8901',
+      '/api': {
+        target: 'http://localhost:8080',
         changeOrigin: true,
-      },
-      '/orders': {
-        target: 'http://localhost:8902',
-        changeOrigin: true,
-      },
+        rewrite: (path) => path.replace(/^\/api/, ''),
+      }
     },
   },
 })

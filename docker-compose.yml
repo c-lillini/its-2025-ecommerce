@@ -22,6 +22,12 @@ services:
     ports:
       - 27017:27017
 
+  apigateway:
+    image: "clillini/apigateway"
+    container_name: "apigateway"
+    ports:
+      - 8080:80
+
   sqldata:
     image: "mcr.microsoft.com/mssql/server:2022-latest"
     container_name: "sqldata"

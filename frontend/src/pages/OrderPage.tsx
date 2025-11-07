@@ -61,10 +61,10 @@ function OrderPage() {
     }
 
     const payload: OrderPayload = {
-      customerName: form.customerName.trim(),
-      orderedAt: timestamp.toISOString(),
-      sku: form.sku.trim(),
-      quantity: form.quantity,
+      cliente: form.customerName.trim(),
+      dataOrdine: timestamp.toISOString(),
+      articolo: form.sku.trim(),
+      quantita: form.quantity,
     }
 
     try {
@@ -150,7 +150,7 @@ function OrderPage() {
             <datalist id="sku-options">
               {items.map((item) => (
                 <option key={item.sku} value={item.sku}>
-                  {item.description}
+                  {item.descrizione}
                 </option>
               ))}
             </datalist>
